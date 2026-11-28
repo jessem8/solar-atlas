@@ -1,0 +1,12 @@
+# Design sources and credits
+
+The [craft review](craft-review.md) distils rules from the sources below. Wording in this plugin is our own unless marked; MIT-licensed sources are credited with their notices in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md). Read the originals for the full reasoning.
+
+| Source | What we took | Terms |
+| --- | --- | --- |
+| [Uizze: "AI UI slop: how to spot it and fix it"](https://uizze.com/ai-ui-slop) and [coding-agent UI checklist](https://uizze.com/coding-agent-ui-checklist) | Counting slop signs instead of debating taste (accent count, radii, emoji, gradients, duplicate labels), testing other states and phone width, keeping deliberate brand choices, giving agents rules instead of "make it better". | Proprietary site; summarised in our own words and linked, nothing copied. |
+| [ThinkUI agent skills](https://thinkui.xyz/skills) | The "ask first, then pass the gate" habit and the before-done questions (specific, evidence, states, content, hierarchy, honest limits). References are evidence for a decision, not templates to copy. | Proprietary site; summarised in our own words and linked. |
+| [Taste Skill by Leonxlnx](https://github.com/Leonxlnx/taste-skill) | Show the real subject, one system (one button pair, one radius scale, one heading scale), every visual renders at each width, everything rests under reduced motion, pause for loops over 5 s, no fade-in on every section, no invented reviews or figures. | MIT. |
+| [Emil Kowalski, design engineering skills](https://github.com/emilkowalski/skills) (`emil-design-eng`, `review-animations` standards) | Frequency-based animation decisions, easing decision order and the strong cubic-bezier curves, duration table, no `scale(0)`, press feedback at 0.97, springs and interruptibility, transform/opacity performance rules, slow-motion review. | MIT. |
+| [Vercel Web Interface Guidelines](https://github.com/vercel-labs/web-interface-guidelines) (also packaged as `web-design-guidelines` in [vercel-labs/agent-skills](https://github.com/vercel-labs/agent-skills)) | Focus-visible rules, no `transition: all`, compositor-friendly animation, interruptible motion, honouring reduced motion, media controls, explicit image dimensions, tabular numbers, safe areas, never disabling zoom. | MIT. |
+| [WCAG 2.2](https://www.w3.org/TR/WCAG22/) | AA contrast, focus appearance, target size, pause/stop/hide. | W3C document licence; referenced. |

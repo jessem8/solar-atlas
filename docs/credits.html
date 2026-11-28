@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#0a0c11">
+  <title>Credits · Solar Atlas</title>
+  <meta name="description" content="Credits, source terms and licences for Solar Atlas and the Motion &amp; 3D Artifacts plugin.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 40 40%27%3E%3Cg fill=%27none%27 stroke=%27%23e9a66c%27 stroke-width=%272%27%3E%3Ccircle cx=%2720%27 cy=%2720%27 r=%2711%27/%3E%3Cellipse cx=%2720%27 cy=%2720%27 rx=%2718%27 ry=%275.5%27 transform=%27rotate(-28 20 20)%27/%3E%3C/g%3E%3C/svg%3E">
+  <link rel="stylesheet" href="./site.css">
+  <style>
+    .credits-page { max-width: 46rem; padding-block: clamp(2.5rem, 6vw, 4.5rem) 4rem; }
+    .credits-page h1 { margin-bottom: 1.25rem; }
+    .credits-page h2 { margin: 3rem 0 1rem; font-size: clamp(1.6rem, 3vw, 2.1rem); }
+    .credits-page > p, .credits-page li p { color: var(--paper-2); }
+    .credits-page ul { margin: 0; padding: 0; list-style: none; border-top: 1px solid var(--line); }
+    .credits-page li { padding: 1rem 0; border-bottom: 1px solid var(--line); }
+    .credits-page li > a:first-child, .credits-page li > strong { font-weight: 600; color: var(--paper); }
+    .credits-page li p { margin-top: .3rem; font-size: .95rem; }
+    .back { display: inline-flex; align-items: center; min-height: 2.75rem; margin-bottom: 1.5rem; font: 500 .72rem/1 var(--mono); letter-spacing: .08em; text-transform: uppercase; color: var(--paper-2); }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="masthead">
+    <div class="wrap masthead-row">
+      <a class="wordmark" href="./index.html" aria-label="Solar Atlas, home">
+        <svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="11"/><ellipse cx="20" cy="20" rx="18" ry="5.5" transform="rotate(-28 20 20)"/><circle class="ink" cx="32" cy="11" r="1.8"/></svg>
+        <span>Solar Atlas</span>
+      </a>
+      <nav aria-label="Sections">
+        <a href="./index.html#atlas">Atlas</a>
+        <a href="./index.html#film">Film</a>
+        <a href="./index.html#plugin">Plugin</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main" class="wrap credits-page">
+    <a class="back" href="./index.html">← Back to Solar Atlas</a>
+    <h1>Credits</h1>
+    <p>Solar Atlas and the Motion &amp; 3D Artifacts plugin are projects by <strong>Jessem Abbedi</strong>. Design pass for v0.2.0 by Picasso.</p>
+    <p style="margin-top:1rem">Solar Atlas combines credited planetary maps with original procedural artwork and a synthesized score. Orbital positions, object sizes and playback time are schematic.</p>
+
+    <h2>Planetary maps</h2>
+    <ul>
+      <li><a href="https://sos.noaa.gov/catalog/datasets/blue-marble-without-clouds/">NASA Blue Marble, land surface, ocean color and sea ice (without clouds)</a><p>NASA Goddard Space Flight Center, Reto Stöckli and Robert Simmon. Distributed by NOAA Science On a Sphere. · Encoded as 2048 × 1024 WebP from the cloud-free NASA composite. Clouds and atmosphere are original interactive layers. <a href="https://www.nasa.gov/nasa-brand-center/images-and-media/">Source usage guidelines</a></p></li>
+      <li><a href="https://pds-geosciences.wustl.edu/missions/lro/lola.htm">LRO LOLA LDAM_8_FLOAT, global lunar albedo</a><p>NASA Goddard Space Flight Center, LRO LOLA Science Team and NASA Planetary Data System Geosciences Node · Rendered the grayscale reflectance as a 2048 × 1024 display texture. Lunar CGI Kit downloads were unavailable during acquisition. The atlas uses the archived LOLA data. <a href="https://www.nasa.gov/nasa-brand-center/images-and-media/">Source usage guidelines</a></p></li>
+      <li><a href="https://pds-geosciences.wustl.edu/missions/lro/lola.htm">LRO LOLA LDEM_4_FLOAT, global lunar elevation</a><p>NASA Goddard Space Flight Center, LRO LOLA Science Team and NASA Planetary Data System Geosciences Node · Computed local surface normals from the kilometer elevation grid. Relief is exaggerated for readability and the map is 1024 × 512. <a href="https://www.nasa.gov/nasa-brand-center/images-and-media/">Source usage guidelines</a></p></li>
+      <li><a href="https://www.jpl.nasa.gov/images/pia07782-cassinis-best-maps-of-jupiter-cylindrical-map/">PIA07782 Cassini&#x27;s Best Maps of Jupiter, cylindrical map without grid</a><p>NASA/JPL/Space Science Institute · Downsampled to 2048 × 1024 and encoded as WebP. Cassini&#x27;s composite uses near-infrared and blue measurements to approximate visible colors. <a href="https://www.jpl.nasa.gov/jpl-image-use-policy/">Source usage guidelines</a></p></li>
+    </ul>
+
+    <h2>Scene and film</h2>
+    <p>Saturn’s rings, solar granulation, cloud motion, the starfield and belt particles were authored for Solar Atlas. The film and the atlas share the same scene. Three.js renders the 3D scene, GSAP drives seekable motion, and HyperFrames rendered the film. The score was synthesized for the project.</p>
+
+    <h2>Science references</h2>
+    <ul>
+      <li><a href="https://science.nasa.gov/solar-system/solar-system-facts/">NASA Solar System facts</a></li>
+      <li><a href="https://ssd.jpl.nasa.gov/planets/phys_par.html">JPL planetary physical parameters</a></li>
+      <li><a href="https://ssd.jpl.nasa.gov/sats/phys_par/">JPL planetary satellite physical parameters</a></li>
+      <li><a href="https://science.nasa.gov/dwarf-planets/">NASA dwarf planets</a> · <a href="https://science.nasa.gov/saturn/facts/">Saturn facts</a> · <a href="https://science.nasa.gov/solar-system/kuiper-belt/">Kuiper Belt</a></li>
+    </ul>
+
+    <h2>Type</h2>
+    <ul>
+      <li><a href="https://github.com/duartp/gloock">Gloock</a><p>Copyright 2022 The Gloock Project Authors. SIL Open Font License 1.1. <a href="./fonts/OFL-gloock.txt">Licence</a></p></li>
+      <li><a href="https://github.com/marcologous/hanken-grotesk">Hanken Grotesk</a><p>Copyright 2021 The Hanken Grotesk Project Authors. SIL Open Font License 1.1. <a href="./fonts/OFL-hankengrotesk.txt">Licence</a></p></li>
+      <li><a href="https://github.com/evilmartians/mono">Martian Mono</a><p>Copyright 2021 The Martian Mono Project Authors. SIL Open Font License 1.1. <a href="./fonts/OFL-martianmono.txt">Licence</a></p></li>
+    </ul>
+
+    <h2>Software</h2>
+    <ul>
+      <li><a href="https://threejs.org/">Three.js</a><p>MIT License.</p></li>
+      <li><a href="https://gsap.com/">GSAP</a><p>GreenSock standard “no charge” license.</p></li>
+      <li><a href="https://esbuild.github.io/">esbuild</a><p>MIT License; build tool only.</p></li>
+    </ul>
+
+    <h2>Craft sources for the v0.2.0 design pass</h2>
+    <p>The plugin’s craft-review stage, and this site’s redesign, follow rules distilled from these sources. MIT-licensed material is credited with its notice inside the plugin; proprietary guides are summarised in our own words.</p>
+    <ul>
+      <li><a href="https://uizze.com/ai-ui-slop">Uizze: AI UI slop, how to spot it and fix it</a><p>Counting slop signs, testing other states and phone width.</p></li>
+      <li><a href="https://thinkui.xyz/skills">ThinkUI agent skills</a><p>Ask first, then pass the gate before calling a UI done.</p></li>
+      <li><a href="https://github.com/Leonxlnx/taste-skill">Taste Skill by Leonxlnx</a><p>MIT. Show the real subject, one system, everything rests under reduced motion.</p></li>
+      <li><a href="https://github.com/emilkowalski/skills">Emil Kowalski, design engineering skills</a><p>MIT. Easing, duration, springs, interruptibility and animation performance.</p></li>
+      <li><a href="https://github.com/vercel-labs/web-interface-guidelines">Vercel Web Interface Guidelines</a><p>MIT. Focus, motion, media and layout rules.</p></li>
+    </ul>
+
+    <h2 id="license">Licences</h2>
+    <p>The plugin code and guidance use the <a href="./plugin-license.txt">MIT License</a>. Solar Atlas media keep the terms of their sources listed above.</p>
+  </main>
+  <footer class="footer">
+    <div class="wrap footer-row">
+      <p>Solar Atlas and Motion &amp; 3D Artifacts are projects by <strong>Jessem Abbedi</strong>. <span class="picasso">Design pass by Picasso.</span></p>
+      <p><a href="./index.html">Home</a> · <a href="./plugin-license.txt">MIT License</a> · <a href="https://github.com/jessem8/solar-atlas">GitHub</a></p>
+    </div>
+  </footer>
+</body>
+</html>

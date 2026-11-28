@@ -1,0 +1,11 @@
+node_modules/
+example/solar-atlas/delivery/
+example/solar-atlas/movie/
+example/solar-atlas/assets/score.wav
+*.log
+.DS_Store
+Thumbs.db
+__pycache__/
+*.pyc
+.env
+.env.*

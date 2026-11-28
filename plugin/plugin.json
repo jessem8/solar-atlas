@@ -1,0 +1,21 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "motion-3d-artifacts",
+  "version": "0.2.0",
+  "description": "Create and review original interactive 3D artifacts and cinematic motion with a craft-review stage (anti-slop, motion craft, WCAG 2.2 AA), reuse-first asset rights checks, and approval-gated upgrades.",
+  "author": {
+    "name": "Jessem Abbedi",
+    "url": "https://github.com/jessem8"
+  },
+  "license": "MIT",
+  "homepage": "https://jessem8.github.io/solar-atlas/",
+  "repository": "https://github.com/jessem8/solar-atlas",
+  "keywords": [
+    "three.js",
+    "motion-design",
+    "3d",
+    "animation",
+    "accessibility",
+    "agent-skill"
+  ]
+}

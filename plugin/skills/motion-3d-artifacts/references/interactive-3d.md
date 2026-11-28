@@ -1,0 +1,8 @@
+# Interactive 3D
+
+Use the project's renderer and build system. For a new standalone browser artifact use Three.js with WebGL2, HTML controls, a local preview, and an editable project with locked dependencies. Use an existing Three.js or React Three Fiber project as it stands. Follow [asset discovery](asset-discovery.md) before creating models or importing resources. Add Blender only when modeling, rigging, lighting, or simulation justifies the extra tool. Inspect GLB in the target viewer after export.
+
+- Define units, bounds, scale, camera limits, controls, and a deliberate opening view around the subject. Test coverage at narrow and wide sizes. Stage the primary action so it reads before secondary movement. Keep textures and geometry within observed device limits and instance repeated objects where useful.
+- Keep a world update callable with a known time and seed. Separate camera or selection input from authored timeline state so a render can reproduce the authored shot without pointer or scroll input. Await required fonts, models, and textures before marking the scene ready.
+- Use labeled, focusable HTML controls for essential actions and expose key information outside the canvas. Offer a reset, a clear keyboard path, a reduced-motion mode that also changes camera behavior, and a poster with equivalent core content if rendering fails.
+- Verify the real build in a permitted browser or headless preview. Check selection, focus, navigation, reduced motion, and fallback. Record device and browser, artifact size, load time, and an observed frame-pacing sample when performance affects delivery.

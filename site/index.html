@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#0a0c11">
+  <title>Solar Atlas · Motion &amp; 3D Artifacts</title>
+  <meta name="description" content="An interactive 3D field guide to the Solar System, a 40-second fly-through, and the open-source agent plugin that made them.">
+  <meta property="og:title" content="Solar Atlas">
+  <meta property="og:description" content="An interactive 3D field guide to the Solar System and the open-source Motion &amp; 3D Artifacts plugin.">
+  <meta property="og:image" content="./media/poster.jpg">
+  <meta property="og:type" content="website">
+  <link rel="preload" href="./fonts/gloock.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="./fonts/hanken.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 40 40%27%3E%3Cg fill=%27none%27 stroke=%27%23e9a66c%27 stroke-width=%272%27%3E%3Ccircle cx=%2720%27 cy=%2720%27 r=%2711%27/%3E%3Cellipse cx=%2720%27 cy=%2720%27 rx=%2718%27 ry=%275.5%27 transform=%27rotate(-28 20 20)%27/%3E%3C/g%3E%3C/svg%3E">
+  <link rel="stylesheet" href="./site.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="masthead">
+    <div class="wrap masthead-row">
+      <a class="wordmark" href="./index.html" aria-label="Solar Atlas, home">
+        <svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="11"/><ellipse cx="20" cy="20" rx="18" ry="5.5" transform="rotate(-28 20 20)"/><circle class="ink" cx="32" cy="11" r="1.8"/></svg>
+        <span>Solar Atlas</span>
+      </a>
+      <nav aria-label="Sections">
+        <a href="#atlas">Atlas</a>
+        <a href="#film">Film</a>
+        <a href="#plugin">Plugin</a>
+        <a href="./credits.html">Credits</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero wrap" id="atlas" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="kicker"><span>Plate I</span> Interactive field guide</p>
+        <h1 id="hero-title">The Solar System, <em>one plate at a time.</em></h1>
+        <p class="lede">Fly from the Sun to the Kuiper Belt in a live 3D atlas: 23 objects, NASA maps for Earth, the Moon and Jupiter, and a 40-second film cut from the same scene.</p>
+        <div class="actions">
+          <a class="button button-primary" href="./atlas/index.html">Open the 3D atlas <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h9M8.5 4.5 12 8l-3.5 3.5"/></svg></a>
+          <a class="button button-quiet" href="#plugin">Get the plugin</a>
+        </div>
+        <dl class="facts">
+          <div><dt>Objects</dt><dd>23</dd></div>
+          <div><dt>Film</dt><dd>40&nbsp;s · 1080p</dd></div>
+          <div><dt>Plugin</dt><dd>v__PLUGIN_VERSION__ · MIT</dd></div>
+        </dl>
+      </div>
+
+      <figure class="plate" id="live-plate">
+        <div class="plate-frame">
+          <img class="plate-poster" src="./media/saturn.webp" width="1264" height="790" alt="Saturn lit from one side, its rings angled across the planet" fetchpriority="high">
+          <div class="plate-launch">
+            <button class="button" type="button" id="launch-atlas" aria-describedby="launch-note">
+              <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5 3.5v9l7-4.5-7-4.5Z"/></svg>
+              Run the live atlas here
+            </button>
+            <p id="launch-note">Loads 2.3&nbsp;MB of WebGL on demand.</p>
+          </div>
+          <span class="reg reg-tl" aria-hidden="true"></span><span class="reg reg-tr" aria-hidden="true"></span>
+          <span class="reg reg-bl" aria-hidden="true"></span><span class="reg reg-br" aria-hidden="true"></span>
+        </div>
+        <figcaption><span>Saturn · 9.54&nbsp;AU</span><a href="./atlas/index.html">Full screen</a></figcaption>
+      </figure>
+    </section>
+
+    <section class="film wrap" id="film" aria-labelledby="film-title">
+      <header class="section-head">
+        <p class="kicker"><span>Plate II</span> The fly-through</p>
+        <h2 id="film-title">Forty seconds from the Sun’s limb to the outer dark.</h2>
+      </header>
+      <div class="film-body">
+        <div class="player">
+          <video id="film-video" controls preload="metadata" playsinline poster="./media/poster.jpg" width="1920" height="1080" aria-describedby="film-text-title">
+            <source src="./media/solar-atlas.mp4" type="video/mp4">
+            <a href="./media/solar-atlas.mp4">Download the fly-through (MP4)</a>
+          </video>
+        </div>
+        <div class="chapters">
+          <h3>Chapters</h3>
+          <ol id="chapters">
+            <li><button type="button" data-t="0"><time>0:00</time><span>A star at the center</span></button></li>
+            <li><button type="button" data-t="7"><time>0:07</time><span>Earth and its Moon</span></button></li>
+            <li><button type="button" data-t="15"><time>0:15</time><span>Jupiter’s storm bands</span></button></li>
+            <li><button type="button" data-t="22"><time>0:22</time><span>The rings of Saturn</span></button></li>
+            <li><button type="button" data-t="33"><time>0:33</time><span>Into the outer dark</span></button></li>
+          </ol>
+          <details class="film-text">
+            <summary id="film-text-title">On-screen text</summary>
+            <ol>
+              <li><strong>A star at the center.</strong> Rising and sinking plasma gives the visible surface its granular texture.</li>
+              <li><strong>Earth and its Moon.</strong> A single star lights both worlds. Their changing angles give us the Moon’s phases.</li>
+              <li><strong>Jupiter’s storm bands.</strong> Cloud bands race in opposite directions around the largest planet.</li>
+              <li><strong>The rings of Saturn.</strong> Countless pieces of ice and rock gather into a disk far wider than the planet.</li>
+              <li><strong>Into the outer dark.</strong> The Kuiper Belt holds icy worlds beyond Neptune, including Pluto and Makemake.</li>
+            </ol>
+            <p>Original synthesized score, no narration. Distances, sizes and time are compressed.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="plugin wrap" id="plugin" aria-labelledby="plugin-title">
+      <header class="section-head">
+        <p class="kicker"><span>Plate III</span> Open-source agent plugin</p>
+        <h2 id="plugin-title">Motion &amp; 3D Artifacts</h2>
+        <p class="section-lede">The skill that built Solar Atlas. It walks a coding agent from brief to delivery for interactive 3D and authored motion, and makes it look for licensed assets before inventing new ones.</p>
+      </header>
+
+      <ol class="stages">
+        <li><span class="stage-n">01</span><h3>Find before you make</h3><p>Search for existing models, textures and motion; judge fit, quality, runtime cost and asset-specific rights; record the decision.</p></li>
+        <li><span class="stage-n">02</span><h3>Build the smallest true scene</h3><p>Three.js and WebGL2 for interactives, a pinned timeline renderer for film, one seekable scene clock shared by both.</p></li>
+        <li class="is-new"><span class="stage-n">03</span><h3>Craft review <small>new in 0.2</small></h3><p>An anti-slop count, motion rules for easing, duration, springs and interruption, and a WCAG&nbsp;2.2&nbsp;AA pass with reduced motion.</p></li>
+        <li><span class="stage-n">04</span><h3>Review and hand off</h3><p>Observed pass, fail or unverified for every check, credits and sources, and upgrades that wait for your approval of an exact checksum.</p></li>
+      </ol>
+
+      <div class="release">
+        <div class="release-card">
+          <p class="release-meta"><span>v__PLUGIN_VERSION__</span><span>__PLUGIN_KB__&nbsp;KB zip</span><a href="./plugin-license.txt">MIT License</a></p>
+          <div class="actions">
+            <a class="button button-primary" href="./downloads/motion-3d-artifacts-__PLUGIN_VERSION__.zip" download>Download plugin v__PLUGIN_VERSION__</a>
+            <a class="button button-quiet" href="__REPO_URL__/tree/main/plugin">Browse source</a>
+          </div>
+          <div class="checksum">
+            <p class="checksum-label" id="sha-label">SHA-256</p>
+            <div class="checksum-row">
+              <code id="sha" aria-labelledby="sha-label" translate="no">__PLUGIN_SHA256__</code>
+              <button type="button" class="copy" data-copy="sha" aria-label="Copy SHA-256 checksum">Copy</button>
+            </div>
+            <p class="checksum-hint">Verify with <code translate="no">sha256sum motion-3d-artifacts-__PLUGIN_VERSION__.zip</code> or <code translate="no">Get-FileHash</code> in PowerShell.</p>
+          </div>
+        </div>
+
+        <div class="install" id="install">
+          <h3>Install</h3>
+          <p>Unzip the download. The folder that holds <code translate="no">plugin.json</code> is the plugin root, and the skill lives in <code translate="no">skills/motion-3d-artifacts</code>.</p>
+          <dl class="install-steps">
+            <div><dt>Codex</dt><dd>Add the plugin root through a local plugin marketplace, or copy <code translate="no">skills/motion-3d-artifacts</code> into <code translate="no">~/.codex/skills/</code>. Start a new session and ask it to “inspect motion-3d-artifacts” to confirm the version.</dd></div>
+            <div><dt>Claude-style agents</dt><dd>Copy <code translate="no">skills/motion-3d-artifacts</code> into <code translate="no">~/.claude/skills/</code> for every project, or <code translate="no">.claude/skills/</code> inside one repository.</dd></div>
+            <div><dt>Any SKILL.md agent</dt><dd>Point the agent’s skills directory at the same folder. The skill is plain Markdown plus one optional Python probe.</dd></div>
+          </dl>
+          <p class="install-note">Upgrading an existing install? Compare the checksum above first; the skill’s Improve flow never activates a new version without your approval.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer-row">
+      <p>Solar Atlas and Motion &amp; 3D Artifacts are projects by <strong>Jessem Abbedi</strong>. <span class="picasso">Design pass by Picasso.</span></p>
+      <p><a href="./credits.html">Credits and sources</a> · <a href="./plugin-license.txt">MIT License</a> · <a href="__REPO_URL__">GitHub</a></p>
+      <p class="fine">Planetary maps: NASA/GSFC, NASA/JPL/Space Science Institute, LRO LOLA team; see credits for terms. Positions, sizes and time are schematic.</p>
+    </div>
+  </footer>
+  <script src="./site.js" defer></script>
+</body>
+</html>

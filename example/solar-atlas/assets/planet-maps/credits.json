@@ -1,0 +1,42 @@
+{
+  "usage": "Solar Atlas is an independent educational visualization. Its lighting, orbital scales and positions are illustrative.",
+  "assets": [
+    {
+      "file": "earth.webp",
+      "title": "NASA Blue Marble, land surface, ocean color and sea ice (without clouds)",
+      "credit": "NASA Goddard Space Flight Center, Reto Stöckli and Robert Simmon. Distributed by NOAA Science On a Sphere.",
+      "source": "https://sos.noaa.gov/catalog/datasets/blue-marble-without-clouds/",
+      "reference": "https://science.nasa.gov/earth/earth-observatory/the-blue-marble-true-color-global-imagery-at-1km-resolution/",
+      "original": "https://sos.noaa.gov/ftp_mirror/land/blue_marble/earth_vegetation/2048.jpg",
+      "usageGuidelines": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "adaptation": "Encoded as 2048 × 1024 WebP from the cloud-free NASA composite. Clouds and atmosphere are original interactive layers."
+    },
+    {
+      "file": "moon.webp",
+      "title": "LRO LOLA LDAM_8_FLOAT, global lunar albedo",
+      "credit": "NASA Goddard Space Flight Center, LRO LOLA Science Team and NASA Planetary Data System Geosciences Node",
+      "source": "https://pds-geosciences.wustl.edu/missions/lro/lola.htm",
+      "original": "https://pds-geosciences.wustl.edu/lro/lro-l-lola-3-rdr-v1/lrolol_1xxx/data/lola_gdr/cylindrical/float_img/ldam_8_float.img",
+      "usageGuidelines": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "adaptation": "Rendered the grayscale reflectance as a 2048 × 1024 display texture. Lunar CGI Kit downloads were unavailable during acquisition. The atlas uses the archived LOLA data."
+    },
+    {
+      "file": "moon-normal.webp",
+      "title": "LRO LOLA LDEM_4_FLOAT, global lunar elevation",
+      "credit": "NASA Goddard Space Flight Center, LRO LOLA Science Team and NASA Planetary Data System Geosciences Node",
+      "source": "https://pds-geosciences.wustl.edu/missions/lro/lola.htm",
+      "original": "https://pds-geosciences.wustl.edu/lro/lro-l-lola-3-rdr-v1/lrolol_1xxx/data/lola_gdr/cylindrical/float_img/ldem_4_float.img",
+      "usageGuidelines": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "adaptation": "Computed local surface normals from the kilometer elevation grid. Relief is exaggerated for readability and the map is 1024 × 512."
+    },
+    {
+      "file": "jupiter.webp",
+      "title": "PIA07782 Cassini's Best Maps of Jupiter, cylindrical map without grid",
+      "credit": "NASA/JPL/Space Science Institute",
+      "source": "https://www.jpl.nasa.gov/images/pia07782-cassinis-best-maps-of-jupiter-cylindrical-map/",
+      "original": "https://d2pn8kiwq2w21t.cloudfront.net/original_images/jpegPIA07782.jpg",
+      "usageGuidelines": "https://www.jpl.nasa.gov/jpl-image-use-policy/",
+      "adaptation": "Downsampled to 2048 × 1024 and encoded as WebP. Cassini's composite uses near-infrared and blue measurements to approximate visible colors."
+    }
+  ]
+}

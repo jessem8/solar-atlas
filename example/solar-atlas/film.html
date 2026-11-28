@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=1920,height=1080">
+<title>Solar Atlas | Across the Sun's country</title>
+<style>
+*{box-sizing:border-box}
+html,body{width:100%;height:100%;margin:0;overflow:hidden;background:#080b13;color:#f5eedf}
+#atlas-film,#world,#shade,#cut{position:absolute;inset:0;width:100%;height:100%;overflow:hidden}
+#world canvas{display:block}
+#shade{background:linear-gradient(90deg,rgba(4,7,14,.84) 0%,rgba(5,8,15,.5) 25%,transparent 56%),linear-gradient(0deg,rgba(5,8,15,.76),transparent 24%),linear-gradient(180deg,rgba(5,8,15,.46),transparent 15%);pointer-events:none}
+#cut{background:#080b13;opacity:0;pointer-events:none}
+#matter{position:absolute;left:88px;top:68px;right:88px;display:flex;justify-content:space-between;align-items:center;font:bold 19px ui-monospace,Consolas,monospace;letter-spacing:.19em;text-transform:uppercase}
+#matter span{color:#e9bd8b}
+#signature{display:flex;gap:17px;align-items:center}
+#signature i{width:13px;height:13px;border:1px solid #e9bd8b;transform:rotate(45deg)}
+#copy{position:absolute;left:88px;bottom:166px;width:680px;}
+#type{font:bold 21px ui-monospace,Consolas,monospace;color:#f4c99d;letter-spacing:.18em;text-transform:uppercase}
+h1{font:normal 100px/.94 Georgia,serif;letter-spacing:-.055em;margin:26px 0 24px;text-wrap:balance}
+#caption{font:normal 29px/1.42 Georgia,serif;max-width:560px;margin:0;color:#e6ddce}
+#footer{position:absolute;left:88px;right:88px;bottom:61px;display:grid;grid-template-columns:1fr auto;align-items:center;gap:26px}
+#track{height:1px;background:#7d786f}
+#progress{width:0;height:2px;background:#f4c99d;}
+#scale{font:18px ui-monospace,Consolas,monospace;color:#e6ddce;letter-spacing:.10em;text-transform:uppercase}
+#atlas-labels{position:absolute;inset:0;pointer-events:none}
+#atlas-labels span{position:absolute;top:0;left:0;font:20px Georgia,serif;color:#f9e7d2;text-shadow:0 2px 6px #040610,0 0 5px #040610}
+</style>
+</head>
+<body>
+<div id="atlas-film" data-composition-id="solar-atlas" data-start="0" data-width="1920" data-height="1080" data-duration="40">
+  <div id="world"></div><div id="shade"></div>
+  <header id="matter"><div id="signature"><i></i> Solar Atlas</div><span id="chapter"></span></header>
+  <div id="atlas-labels" hidden><span data-body="jupiter">Jupiter</span><span data-body="saturn">Saturn</span><span data-body="neptune">Neptune</span></div>
+  <div id="copy"><div id="type"></div><h1 id="title"></h1><p id="caption"></p></div>
+  <footer id="footer"><div id="track"><div id="progress"></div></div><span id="scale">Distances, sizes and time compressed</span></footer>
+  <div id="cut"></div>
+  <audio id="atlas-score" src="./score.wav" class="clip" data-start="0" data-duration="40" data-track-index="1" data-volume="0.8" preload="auto"></audio>
+</div>
+<script src="./film.js"></script>
+<script>
+window.solarAtlasReady.then(({ timeline }) => {
+  window.__timelines ||= {};
+  window.__timelines["solar-atlas"] = timeline;
+  window.__hfForceTimelineRebind?.();
+});
+</script>
+</body>
+</html>
